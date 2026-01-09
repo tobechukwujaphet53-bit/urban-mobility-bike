@@ -1,0 +1,1072 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+:root {
+    --links-a-color:#000000;
+    --links-a-hover-color: #fff;
+    --scooter-made-simple-color:#fff;
+    --scooter-made-simple-h5-hover: #fcb72b;
+    --scooter-made-simple-a-color:#fff;
+    --locate-app-p: #b9bcc2;
+    --locate-app-h4:#1a2a3e;
+    --pick-scooter-h4:#1a2a3e;
+    --pick-scooter-p: #b9bcc2;
+    --enjoy-your-ride-h4:#1a2a3e;
+    --enjoy-your-ride-p: #b9bcc2;
+    --easy-telemetry-h3:#1a2a3e;
+    --easy-telemetry-p: #b9bcc2;
+    --learn-more-button-a:#fcb72b;
+    --zero-hassle-h3-color: #1a2a3e;
+    --zero-hassle-p-color: #b9bcc2;
+    --learn-payments-links-a-color: #fff;
+    --footer-background-color:#495466;
+    --playstore-background-color-a:#e5ecf4;
+    --three-icons-background-color:#333a44;
+    --background-color-number-02: #ffbe00;
+    --right-p-backgound-color: #f2f5fa;
+}
+
+
+
+body{
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.links{
+    padding: 15px;
+    text-align: center;
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    color: var(--links-a-color)
+}
+
+.links a:hover{
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    background-color: #fcb72b;
+    color: var(--links-a-hover-color)
+}
+
+.image-1 img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.image-1{
+    height: 400px;
+}
+
+.Scooter-made-simple{
+    margin: -450px 30px 0;
+    text-align: center;
+    color: var(--scooter-made-simple-color);
+}
+
+.Scooter-made-simple h5{
+    font-size: 50px;
+}
+
+.Scooter-made-simple h5:hover{
+    color:var(--scooter-made-simple-h5-hover)
+}
+
+.Scooter-made-simple p{
+    font-size: 15px;
+    font-family: "Roboto", sans-serif;
+    margin-top: -60px;
+    line-height: 1.5;
+    color: var(--links-a-hover-color);
+}
+
+
+
+.Scooter-made-simple p:hover{
+    opacity: 0.5;
+}
+
+.Scooter-made-simple a{
+    text-decoration: none;
+    padding: 10px;
+    background-color:#fcb72b ;
+    line-height: 60px;
+    color: var(--scooter-made-simple-a-color)
+}
+
+.get-scootin-link{
+    margin-top: 30px;
+    margin-left: 530px;
+}
+
+.first-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 90px 90px 0;
+    place-items: center;
+    justify-items: center;
+}
+
+.locate-app img{
+    width: 60px;
+}
+
+.locate-app p{
+    font-size: 10px;
+    color:var(--locate-app-p)
+}
+
+.locate-app h4{
+    color: var(--locate-app-h4)
+}
+
+.pick-scooter img{
+    width: 60px;
+}
+
+.pick-scooter h4{
+    color: var(--pick-scooter-h4)
+}
+
+.pick-scooter p{
+    font-size: 10px;
+    color:var(--pick-scooter-p)
+}
+
+.enjoy-your-ride img{
+    width: 60px;
+}
+
+.enjoy-your-ride h4{
+    color: var(--enjoy-your-ride-h4)
+}
+
+.enjoy-your-ride p{
+    font-size: 10px;
+    color: var(--enjoy-your-ride-p)
+}
+
+.second-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 90px;
+}
+
+.easy-telemetry{
+    margin-left: -30px;
+}
+
+.easy-telemetry h3{
+    font-size: 25px;
+    color: var(--easy-telemetry-h3)
+}
+
+.easy-telemetry p{
+    font-size: 10px;
+    line-height: 1.5;
+    color: var(--easy-telemetry-p)
+}
+
+.image-2 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.learn-more-button a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 10px;
+    padding: 10px;
+    background-color: var(--learn-more-button-a)
+}
+
+.learn-more-button{
+    margin-left: 130px;
+}
+
+.third-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+.zero-hasle{
+    margin-left: -20px;
+}
+
+.zero-hasle h3{
+    font-size: 25px;
+    color: var(--zero-hassle-h3-color)
+}
+
+.zero-hasle p{
+    font-size: 10px;
+    color: var(--zero-hassle-p-color)
+
+}
+
+.image-3 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.learn-payments-links{
+    margin: -90px 130px 40px;
+}
+
+.learn-payments-links a{
+    text-decoration: none;
+    background-color: #fcb72b;
+    padding: 10px;
+    font-size: 10px;
+    color: var(--learn-payments-links-a-color)
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--footer-background-color)
+}
+
+.sing-up{
+    padding: 60px;
+}
+
+.sing-up h2{
+    margin: 20px 60px 0;
+    color: var(--playstore-background-color-a);
+    font-size: 35px;
+}
+
+.playstore a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: var(--playstore-background-color-a)
+}
+
+.playstore{
+    margin-right: 200px;
+}
+
+.three-icons{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    background-color: var(--three-icons-background-color) 
+}
+
+.icons-images img{
+    width: 20px;
+    padding: 5px;
+}
+
+
+
+/* responsive website */
+
+@media screen and (max-width:800px){
+    .Scooter-made-simple h5{
+        font-size: 35px;
+    }
+
+    .Scooter-made-simple p{
+        font-size: 19px;
+        margin-top: -30px;
+    }
+
+    .Scooter-made-simple{
+        margin-top: -450px;
+    }
+
+    .Scooter-made-simple a{
+        line-height: 90px;
+    }
+
+    .first-section{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .locate-app h4{
+        font-size: 30px;
+        margin-left: -70px;
+    }
+   
+    .locate-app p{
+        font-size: 20px;
+        margin-left: -70px;
+    }
+
+    .locate-app img{
+        width: 100px;
+        margin: 0 0 -35px;
+    }
+
+    .pick-scooter img{
+        width: 100px;
+    }
+    
+    .pick-scooter h4{
+        font-size: 30px;
+        margin: 0 -70px 0;
+    }
+    
+    .pick-scooter p{
+        font-size: 20px;
+        margin-left: -70px;
+    }
+    
+    .enjoy-your-ride img{
+        width: 100px;
+    }
+    
+    .enjoy-your-ride h4{
+        font-size: 30px;
+        margin: 0 -70px 0;   
+    }
+    
+    .enjoy-your-ride p{
+        font-size: 20px;
+        margin-left: -70px;
+    }
+
+    .second-section{
+        display: flex;
+        flex-direction: column;
+        margin-left: -70px;
+    }
+    
+    .easy-telemetry h3{
+        font-size: 30px;
+    }
+
+    .easy-telemetry p{
+        font-size: 15px;
+    }
+
+    .image-2 img{
+        margin-left: -50px;
+    }    
+
+    .learn-more-button {
+        margin-left: 100px;
+        margin-top: 40px;
+    }
+    
+    .learn-more-button a{
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .third-section{
+        display: flex;
+        flex-direction: column;
+        margin-left: -80px;
+    }
+    
+    .zero-hasle h3{
+        font-size: 30px;
+    }
+
+    .zero-hasle p{
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .learn-payments-links a{
+        font-size: 20px;
+        padding: 20px;
+    }
+    
+    .learn-payments-links{
+        margin-left: 100px;
+        margin-top: -30px;
+        
+    }
+
+    
+    .image-3 img{
+        margin-left: -60px;
+    } 
+
+    .footer{
+        display: flex;
+        flex-direction: column;
+        padding: 50px;
+    }    
+    
+    .sing-up h2{
+        font-size: 15px;
+        margin-top: -40px;
+        margin-left: -30px;
+    }
+
+    .third-br{
+        display: none;
+    }
+
+    .playstore{
+        margin: -40px 190px 0;
+    }
+    
+    .playstore a{
+        padding: 15px;
+
+    }
+    
+    .icons-images img{
+        width: 30px;
+    }
+
+    .three-icons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+/* for br's only */
+
+@media screen and (max-width:490px) {
+      .first-br{
+          display: none;
+        }
+        
+        .Scooter-made-simple{
+            margin-top: -440px;
+            color: #fff;
+        }
+
+        .Scooter-made-simple h5{
+            font-size: 35px;
+       }
+
+        .Scooter-made-simple p{
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .second-section{
+            margin-left: 50px;
+        }
+
+        .third-section {
+            margin-left: 50px;
+        }
+
+        .learn-payments-links{
+            margin-left: 100px;
+            
+        }
+        
+        .learn-payments-links a{
+            padding: 25px;
+            font-size: 15px;
+            margin-right: -20px;
+        } 
+
+        /* .image-1 img{
+        width: 100%;
+    } */
+}
+
+@media screen and (max-width:334px) {
+    .learn-payments-links a{
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .sing-up h2{
+       font-size: 15px;
+       margin-left: -90px; 
+    }
+
+    .third-br{
+        display: none;
+    }
+
+    .Scooter-made-simple{
+       margin-top: -400px;
+    }
+
+    .Scooter-made-simple p{
+        font-size: 13px;
+    }    
+
+    .image-1 img{
+        height: 500px;
+    }
+
+}
+
+
+
+
+
+
+
+
+/* 
+
+
+
+
+/* About.css */
+
+.about-body{
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+.about-links a{
+    text-decoration: none;
+    padding: 10px;
+    color: var(--links-a-color)
+}
+
+.about-links{
+    padding: 20px;
+}
+
+.about-links a:hover{
+    background-color: var(--scooter-made-simple-h5-hover);
+    border-radius: 10px;
+    color: var(--links-a-hover-color);
+}
+
+
+ .image-container{
+    position: relative; 
+} 
+
+
+.about-background-image {
+  position: relative;            
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+} 
+
+ 
+.image-container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1; 
+} 
+
+.about-background-image img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+ .about-text h5{
+    margin: -60px 90px 0;
+    font-size: 30px;
+} 
+
+ .about-text{
+    position: absolute;
+    top: 100%; left: 10%;
+    transform: translate(-50%, -50%);
+    color: var(--learn-payments-links-a-color); 
+    font-size: 24px;
+    z-index: 2; 
+} 
+
+.first-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.mobility-digital h2{
+    font-size: 30px;
+    color: var(--easy-telemetry-h3);
+}
+
+.mobility-digital p{
+    font-size: 10px;
+    line-height: 1.5;
+    color: var(--footer-background-color);
+}
+
+.first-image img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.second-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.second-image img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+}
+
+.better-urban h2{
+    font-size: 30px;
+    color: var(--easy-telemetry-h3);
+}
+
+.better-urban p{
+    font-size: 10px;
+    color: var(--footer-background-color);
+    line-height: 1.5;
+}
+
+.our-values h3{
+    text-align: center;
+    font-size: 25px;
+    color: var(--easy-telemetry-h3);
+}
+
+.the-value-images img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.the-value-images {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+
+.third-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 100px;
+    place-items: center;
+    gap: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+ .our-tech h5{
+     font-size: 15px;
+     margin-left: 50px;
+     color: var(--easy-telemetry-h3);
+    } 
+    
+.our-tech p{
+    font-size: 10px;
+    color: var(--footer-background-color);
+}
+
+.number-01{
+    margin-left: 70px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: var(--background-color-number-02);
+    color: var(--easy-telemetry-h3);
+    font-weight: 800;
+    text-align: center;
+    margin: 0 45px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.our-integrity h5{
+    font-size: 15px;
+    margin-left: 40px;
+    color: var(--easy-telemetry-h3);
+    /* margin: -30px 0 0; */
+}
+
+.our-integrity p{
+    font-size: 10px;
+    color: var(--footer-background-color);
+}
+
+.number-02{
+    margin-left: 70px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color:var(--background-color-number-02);
+    font-weight: 800;
+    color: var(--easy-telemetry-h3);
+    margin: -50px 45px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.our-community h5{
+    font-size: 15px;
+    margin-left: 30px;
+    color: var(--easy-telemetry-h3);
+}
+
+.our-community p{
+    font-size: 10px;
+    color: var(--footer-background-color);
+}
+
+.number-03{
+    margin-left: 60px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color:var(--background-color-number-02);
+    font-weight: 800;
+    color: var(--easy-telemetry-h3);
+    margin: -50px 45px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.faqs{
+    text-align: center;
+    color: var(--easy-telemetry-h3);
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 70px;
+}
+
+.fourth-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:400px;
+}
+
+.right p{
+    font-size: 10px;
+}
+
+.left{
+    margin-left: -20px;
+    margin-top: -220px;
+    color: var(--easy-telemetry-h3);
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.right{
+    margin-left: -250px;
+}
+
+.right h3{
+    color: var(--easy-telemetry-h3);
+}
+
+.right p{
+    color: var(--footer-background-color);
+    padding: 20px;
+    line-height: 1.5;
+    background-color: var(--right-p-backgound-color)
+}
+
+.fiveth-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:100px;
+    margin-left: -90px;
+}
+
+.safe-driving{
+    margin-left: 90px;
+    color: var(--easy-telemetry-h3);
+    font-size: 25px;
+    font-weight: 700;
+    /* gap: 200px; */
+}
+
+.right-safe-driving{
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+.right-safe-driving h3{
+    color: var(--easy-telemetry-h3);
+}
+
+.right-safe-driving p{
+    font-size: 10px;
+    background-color:  var(--right-p-backgound-color);
+    padding: 48px;
+    line-height: 1.5;
+    color: var(--footer-background-color)
+}
+
+.scoot-off{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    gap: 500px;
+    background-color: var(--footer-background-color);
+    margin-left: -90px;
+}
+
+.scoot-off h3{
+    margin-left: -40px;
+    color: var(--playstore-background-color-a);
+    font-size: 40px;
+}
+
+.scoot-off a{
+    text-decoration: none;
+    padding: 20px;
+    background-color: var(--playstore-background-color-a);
+    border-radius: 10px;
+    /* margin-right: 100px; */
+    margin-left: -190px;
+}
+
+.sixeth-section{
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    background-color: var(--three-icons-background-color);
+}
+
+.sixeth-section img{
+    width: 20px;
+    padding: 8px;
+}
+
+.my-bottom-name{
+    text-align: center;
+    background-color:#333a44;
+    color: var(--scooter-made-simple-color);
+}
+
+
+
+/* RESPONSIVE-WEBSITE */
+
+
+@media screen and (max-width:800px) {
+    
+     .about-text h5{
+        margin-right: 20px;
+    }
+
+    .first-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobility-digital h2{
+        margin-left: 20px;
+    }
+
+    .mobility-digital p{
+        font-size: 15px;
+        margin-left: 20px;
+    }
+
+    .first-image img{
+        margin-left: 20px;
+    }
+
+    .second-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .second-image img{
+        margin-left: 20px;
+    }
+
+    .better-urban h2{
+        margin-left: 20px;
+    }
+
+    .better-urban p{
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .the-value-images{
+        gap: 30px;
+    }
+
+    .the-value-images img{
+        width: 300px;
+        height: 200px;
+        border-radius: 0;
+    }
+
+    .third-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .number-01{
+        padding: 20px;
+        font-size: 25px;
+        /* margin-left: -15px; */
+    }
+    
+    .our-tech h5{
+        font-size: 20px;
+    }
+    
+    .our-tech p{
+        font-size: 15px;
+    }
+    
+    .number-02{
+        padding: 20px;
+        font-size: 25px;
+        
+    }
+    
+    .our-integrity h5{
+        font-size: 20px;
+    }
+    
+    .our-integrity p{
+        font-size: 15px;
+    }
+    
+    .number-03{
+        padding: 20px;
+        font-size: 25px;
+    }
+    
+    .our-community h5{
+        font-size: 20px;
+    }
+    
+    .our-community p{
+        font-size: 15px;
+    }
+
+    .fourth-container{
+        display: flex;
+        flex-direction: column;
+    }
+    
+      .left{
+        margin-top: 90px;
+    }
+
+    .right{
+        margin:-380px 10px 0 ;
+        /* padding: 20px; */
+    }
+
+      .fiveth-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .safe-driving {
+         margin-top: 50px;
+    }
+
+    .right-safe-driving{
+        margin: -100px 100px 0;
+    }
+
+   
+    .scoot-off{
+        display: flex;
+        flex-direction: column;
+        padding: 90px;
+
+    }
+
+    .scoot-off h3{
+        font-size: 20px;
+    }
+
+    .scoot-off a{
+        margin-left: 40px;
+        margin-top: -500px;
+    }
+
+    .right-safe-driving{
+        margin-right: 10px;
+    }
+
+    .the-value-images img{
+        /* display: flex; */
+        /* flex-direction: column; */
+        overflow: hidden;
+    }
+
+    .sixeth-section{
+        display: flex;
+        justify-content: center;
+
+        align-items: center;
+    }
+
+    .sixeth-section img{
+        width: 30px;    
+    }
+
+    .the-value-images{
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+@media screen and (max-width:490px) {
+    .the-value-images img{
+        /* margin: 0 -600px 0; */
+        margin-left: -70px;
+    }
+
+    .third-container{
+        margin-left: -70px;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .the-value-images img{
+        margin-left: 10px;
+    }
+
+    .third-container{
+        margin-left: 10px;
+    }
+}
+
